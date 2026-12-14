@@ -9,7 +9,7 @@ This root cause was recovered by **patch-diffing** the two `libjson.so` builds
 diffing the decompiled C. After filtering register-allocation / label-address
 noise, the patch is **one semantic change**.
 
-Demo Video ![DOS](./mikroTikDos.mp4)
+Demo Video ![DOS](./mikroTikDoS.mp4)
 
 ## The patch delta
 
